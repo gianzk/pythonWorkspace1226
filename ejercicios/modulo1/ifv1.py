@@ -5,7 +5,7 @@ montoMaximo=200000
 
 # pedir al usuario datos
 name = input("ingrese su nombre:")
-salario = input("ingrese su salario:")
+salario = float(input("ingrese su salario:"))
 isDepend = input("es dependiente(S/N)")
 
 factorPrestamo = 2.5
@@ -22,3 +22,4 @@ else:
 
 
 
+print("Termino programa")
