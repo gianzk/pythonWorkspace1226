@@ -12,4 +12,10 @@ def saludarv2(name):
 
 nombre=input("como te llamas?")
 
+def saludarv3():
+    cualquierVariable=input("como te llamas? v3")
+    print("hola como estas?",cualquierVariable)
+
+
 saludarv2(nombre)
+saludarv3()
