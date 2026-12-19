@@ -6,7 +6,7 @@ def callMenu():
         Bienvenido sistema datux
         1.Crear usuario
         2.Crear archivo
-        3.
+        3.Registrar Usuario
         4.Salir
     """
     print(msgOpciones)

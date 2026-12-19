@@ -1,8 +1,10 @@
 from vista.menu import callMenu
 from controlador.servicios import servicesMenu
-import os
+from modelo.bd import db
+
+
 if __name__ == "__main__":
-    print('ruta1', os.getcwd())
+    database = db("sistemav0.db")
     while True:
         opcion = callMenu()
         print("esta es la opcion", opcion)
